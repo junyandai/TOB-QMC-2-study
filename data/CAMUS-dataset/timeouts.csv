@@ -1,0 +1,5 @@
+size,replicate,qType,correction,beta,time_limit_hours,status
+150,00,mul,Bon,0.95,24,TIMEOUT
+150,00,mul,Bon,1,24,TIMEOUT
+150,00,mul,BBC,0.95,24,TIMEOUT
+150,00,mul,BBC,1,24,TIMEOUT

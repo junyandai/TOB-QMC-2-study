@@ -1,0 +1,9 @@
+round	base_bin_zero_based	role
+1	2	training
+1	3	training
+1	0	evaluation
+1	1	evaluation
+2	2	training
+2	3	training
+2	0	evaluation
+2	1	evaluation
